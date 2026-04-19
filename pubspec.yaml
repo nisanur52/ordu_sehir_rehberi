@@ -1,0 +1,39 @@
+name: flutter_application_1
+description: "Ordu Gezi Rehberi"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/boztepe_asil.jpeg
+    - assets/images/boztepe.jpeg
+    - assets/images/hoynat1.jpeg
+    - assets/images/hoynat2.jpeg
+    - assets/images/ordu_ciseli.jpeg
+    - assets/images/sagra2.jpg
+    - assets/images/ordu_yason_klise_ic.jpeg
+    - assets/images/persembe_yaylasi.jpg
+    - assets/images/sagra.jpg
+    - assets/images/tasbasi.jpeg
+    - assets/images/teleferik.jpeg
+    - assets/images/yason.jpg
+    - assets/images/yason_dis.jpg
+    - assets/images/tasbasi2.jpg
+    - assets/images/persembe_yaylasi2.jpg
+    - assets/images/ordu_ciseli.jpeg
+    - assets/images/şelale.jpg
